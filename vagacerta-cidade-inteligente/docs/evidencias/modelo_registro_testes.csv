@@ -1,0 +1,8 @@
+id,categoria,objetivo,comando_executado,resultado_esperado,resultado_observado,usuario_conexao,arquivo_evidencia,data_execucao
+T01,Consulta,,,,,,,,
+T02,Procedure,,,,,,,,
+T03,COMMIT,,,,,,,,
+T04,ROLLBACK,,,,,,,,
+T05,Integridade referencial,,,,,,,,
+T06,Permissoes,,,,,,,,
+T07,Indice EXPLAIN,,,,,,,,
